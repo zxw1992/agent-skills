@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文科学纪录片 · Blender"
+  short_description: "从单篇论文、专题或研究团队历年工作制作有据可查的中文三维科学纪录片"
+  default_prompt: "用 $paper-to-documentary 把这些论文制作成 Blender 中文科学纪录片，讲清原理、证据与局限，并交付成片和可编辑工程。"
